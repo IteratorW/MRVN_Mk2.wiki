@@ -12,5 +12,7 @@ If enabled, users will be able to execute slash commands from a message, using a
 # Message Command Prefix | `command_prefix` (default: `!`)
 Users will need to use this prefix to execute slash commands from a message.
 
+Note: you can use these prefixes: `!`, `$`, `%`, `^`, `&`, `*`, `+`, `?`, `>`, `<`, `=`, `/`, `|`
+
 # Allow DM Commands | `dm_commands` (default: `False`) [Global]
 A global setting that enables or disables ability to run non-guild commands in bot Direct Messages.
