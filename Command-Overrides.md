@@ -5,3 +5,4 @@ Using `/override` command accordingly, you can:
 * Restrict a command to be executed only in specified channels
 * Restrict a command to be executed only if a user has specified permissions
 * Specify a command prefix, so users will need to use the specified prefix to execute this command.
+Note: you can use these prefixes: `!`, `$`, `%`, `^`, `&`, `*`, `+`, `?`, `>`, `<`, `=`, `/`, `|`
